@@ -1,0 +1,12 @@
+# Backend
+fastapi>=0.111
+uvicorn>=0.26
+
+# Agents
+websockets>=11.0
+transformers>=4.40
+torch>=2.1
+safetensors>=0.3
+
+# Dashboard
+streamlit>=1.27
